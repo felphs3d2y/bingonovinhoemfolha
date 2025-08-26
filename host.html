@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Host - Bingo Matemático</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <img src="./senac-logo.png" alt="Logo do SENAC" class="logo-senac" />
+
+    <h1>Painel do Host</h1>
+
+    <div>
+      <button id="btn-sortear">Sortear Operação</button>
+    </div>
+
+    <h2 id="ultimo-numero">Nenhuma operação sorteada ainda...</h2>
+
+    <div id="numeros-sorteados">
+      <h3>Operações já sorteadas:</h3>
+      <div id="lista-sorteados"></div>
+    </div>
+
+
+    <img style="width: 200px; height: 200px;" src="/LkuMU5.jpg" alt="">
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
